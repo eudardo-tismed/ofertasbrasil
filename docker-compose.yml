@@ -17,8 +17,8 @@ services:
       RUN_MIGRATIONS: ${RUN_MIGRATIONS:-true}
 
       # Painel Admin e Autenticação
-      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Defina ADMIN_PASSWORD nas variáveis do Portainer}
-      SESSION_SECRET: ${SESSION_SECRET:?Defina SESSION_SECRET nas variáveis do Portainer}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-ofertas2026}
+      SESSION_SECRET: ${SESSION_SECRET:-ofertasbrasil25-change-in-production}
       MESTRE_API_KEY: ${MESTRE_API_KEY:-}
 
       # Banco de dados PostgreSQL (use DATABASE_URL ou as variáveis PG* separadas)
