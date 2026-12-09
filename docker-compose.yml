@@ -10,6 +10,8 @@ services:
     restart: unless-stopped
     ports:
       - "${APP_PORT:-3000}:3000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     environment:
       NODE_ENV: production
       PORT: 3000
@@ -21,8 +23,13 @@ services:
       SESSION_SECRET: ${SESSION_SECRET:?Defina SESSION_SECRET nas variáveis do Portainer}
       MESTRE_API_KEY: ${MESTRE_API_KEY:-}
 
-      # Banco de dados PostgreSQL
-      DATABASE_URL: ${DATABASE_URL:?Defina DATABASE_URL nas variáveis do Portainer}
+      # Banco de dados PostgreSQL (use DATABASE_URL ou as variáveis PG* separadas)
+      DATABASE_URL: ${DATABASE_URL:-}
+      PGHOST: ${PGHOST:-host.docker.internal}
+      PGPORT: ${PGPORT:-5432}
+      PGDATABASE: ${PGDATABASE:-ofertasbrasil}
+      PGUSER: ${PGUSER:-postgres}
+      PGPASSWORD: ${PGPASSWORD:-}
       PGSSLMODE: ${PGSSLMODE:-disable}
 
       # Amazon S3 (opcional — se vazio, usa volume local /app/uploads)
