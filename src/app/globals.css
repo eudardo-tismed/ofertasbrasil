@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Light palette (default tokens matching Emerald Commerce Design System) */
+  --color-accent: #F59E0B;
+  --color-success: #0A6C4F;
+  --color-warning: #D97706;
+
+  --color-primary: var(--ds-primary);
+  --color-on-primary: var(--ds-on-primary);
+  --color-primary-container: var(--ds-primary-container);
+  --color-on-primary-container: var(--ds-on-primary-container);
+
+  --color-secondary: var(--ds-secondary);
+  --color-on-secondary: var(--ds-on-secondary);
+  --color-secondary-container: var(--ds-secondary-container);
+  --color-on-secondary-container: var(--ds-on-secondary-container);
+
+  --color-error: var(--ds-error);
+  --color-on-error: var(--ds-on-error);
+  --color-error-container: var(--ds-error-container);
+  --color-on-error-container: var(--ds-on-error-container);
+
+  --color-surface: var(--ds-surface);
+  --color-surface-lowest: var(--ds-surface-lowest);
+  --color-surface-low: var(--ds-surface-low);
+  --color-surface-container: var(--ds-surface-container);
+  --color-surface-high: var(--ds-surface-high);
+  --color-surface-variant: var(--ds-surface-variant);
+
+  --color-on-surface: var(--ds-on-surface);
+  --color-on-surface-variant: var(--ds-on-surface-variant);
+  --color-outline: var(--ds-outline);
+  --color-outline-variant: var(--ds-outline-variant);
+
+  --font-headline: "Sora", system-ui, sans-serif;
+  --font-body: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+:root {
+  --ds-primary: #00523A;
+  --ds-on-primary: #FFFFFF;
+  --ds-primary-container: #0A6C4F;
+  --ds-on-primary-container: #96EAC5;
+
+  --ds-secondary: #855300;
+  --ds-on-secondary: #FFFFFF;
+  --ds-secondary-container: #FEA619;
+  --ds-on-secondary-container: #684000;
+
+  --ds-error: #BA1A1A;
+  --ds-on-error: #FFFFFF;
+  --ds-error-container: #FFDAD6;
+  --ds-on-error-container: #93000A;
+
+  --ds-surface: #F7FAF6;
+  --ds-surface-lowest: #FFFFFF;
+  --ds-surface-low: #F1F5F0;
+  --ds-surface-container: #EBEFEA;
+  --ds-surface-high: #E5E9E5;
+  --ds-surface-variant: #DAE5DD;
+
+  --ds-on-surface: #181D1A;
+  --ds-on-surface-variant: #3F4943;
+  --ds-outline: #6F7A73;
+  --ds-outline-variant: #BEC9C2;
+}
+
+.dark {
+  --ds-primary: #84D7B3;
+  --ds-on-primary: #003827;
+  --ds-primary-container: #0A6C4F;
+  --ds-on-primary-container: #96EAC5;
+
+  --ds-secondary: #FFB95F;
+  --ds-on-secondary: #472A00;
+  --ds-secondary-container: #EE9800;
+  --ds-on-secondary-container: #5B3800;
+
+  --ds-error: #FFB4AB;
+  --ds-on-error: #690005;
+  --ds-error-container: #93000A;
+  --ds-on-error-container: #FFDAD6;
+
+  --ds-surface: #101412;
+  --ds-surface-lowest: #0B0F0D;
+  --ds-surface-low: #181D1A;
+  --ds-surface-container: #1C211E;
+  --ds-surface-high: #262B28;
+  --ds-surface-variant: #3F4943;
+
+  --ds-on-surface: #E0E3DF;
+  --ds-on-surface-variant: #BEC9C2;
+  --ds-outline: #88938C;
+  --ds-outline-variant: #3F4943;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--ds-surface);
+  color: var(--ds-on-surface);
+  font-family: var(--font-instrument-sans), "Instrument Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+  line-height: 1;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+  line-height: 1;
+}
+
+/* Scrollbar limpa para chips horizontais */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

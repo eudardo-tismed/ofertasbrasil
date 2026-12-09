@@ -1,0 +1,414 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil e Integração com Instagram (Web) — @ofertasBrasil25</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'success': '#0A6C4F',
+        'warning': '#D97706',
+        'light-primary': '#00523A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A6C4F',
+        'light-on-primary-container': '#96EAC5',
+        'light-secondary': '#855300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA619',
+        'light-on-secondary-container': '#684000',
+        'light-tertiary': '#77312D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#944843',
+        'light-on-tertiary-container': '#FFCDC9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF6',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF6',
+        'light-surface-dim': '#D7DBD7',
+        'light-surface-bright': '#F7FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E5',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A73',
+        'light-outline-variant': '#BEC9C2',
+        'light-inverse-surface': '#2D312F',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#84D7B3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#84D7B3',
+        'dark-on-primary': '#003827',
+        'dark-primary-container': '#0A6C4F',
+        'dark-on-primary-container': '#96EAC5',
+        'dark-secondary': '#FFB95F',
+        'dark-on-secondary': '#472A00',
+        'dark-secondary-container': '#EE9800',
+        'dark-on-secondary-container': '#5B3800',
+        'dark-tertiary': '#FFB3AD',
+        'dark-on-tertiary': '#591B19',
+        'dark-tertiary-container': '#944843',
+        'dark-on-tertiary-container': '#FFCDC9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#262B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C2',
+        'dark-outline': '#88938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312F',
+        'dark-inverse-primary': '#096C4F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Desktop Sidebar (Shell parity) -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 lg:min-h-[1024px] bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-lg justify-between" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-SsE0jJYfYcpUeE-Uca3zVRqh30dS4HERLawMDaZBS3Y7B50VCGe4jHjc5HhogYrkFt7Fo7uzV0l20PAeEecioYTr-KxcroxjOnz0OCK1jUEa6TVhbp2j1JUfdQdtKpIfYZmx_WkO55rN1LsTSV3dJRyjamXIlakEODMBozuYqAabDsW2Af4LPn4Xgj4-CZbGIgMKOb1LXxmw2cTwXVZAMyCdDKI7HzENVm3mZcpH6B3DtI_9LQDORERvE4TdwA" alt="Logo @ofertasBrasil25" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shrink-0">
+          <div class="min-w-0">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">@ofertasBrasil25</span>
+              <span class="inline-block w-2 h-2 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Link na bio ativo</p>
+          </div>
+        </div>
+
+        <nav aria-label="Navegação principal desktop" class="flex flex-col gap-gutter-xs">
+          <a href="#painel" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Painel</span>
+          </a>
+          <a href="#catalogo" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-lg">Catálogo</span>
+          </a>
+          <a href="#cliques" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg">Cliques</span>
+          </a>
+          <a href="#ajustes" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-variant text-light-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-lg">Ajustes</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Bio conectada</span>
+        <span class="font-mono text-mono-md text-light-primary truncate" data-design-text-token="mono-md">bio.ofertasbrasil25.com.br</span>
+      </div>
+    </aside>
+
+    <!-- Mobile/Tablet Sticky Header -->
+    <header class="lg:hidden sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-SsE0jJYfYcpUeE-Uca3zVRqh30dS4HERLawMDaZBS3Y7B50VCGe4jHjc5HhogYrkFt7Fo7uzV0l20PAeEecioYTr-KxcroxjOnz0OCK1jUEa6TVhbp2j1JUfdQdtKpIfYZmx_WkO55rN1LsTSV3dJRyjamXIlakEODMBozuYqAabDsW2Af4LPn4Xgj4-CZbGIgMKOb1LXxmw2cTwXVZAMyCdDKI7HzENVm3mZcpH6B3DtI_9LQDORERvE4TdwA" alt="Logo @ofertasBrasil25" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0">
+        <div class="min-w-0">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">@ofertasBrasil25</span>
+            <span class="inline-block w-2 h-2 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Link na bio ativo</p>
+        </div>
+      </div>
+
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md shrink-0">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">add</span>
+        <span data-design-text-token="label-md">Novo anúncio</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 max-w-6xl mx-auto w-full px-page-margin lg:px-gutter-xl py-gutter-lg lg:py-gutter-xl pb-24 lg:pb-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Desktop Top Bar -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Perfil e Integração com Instagram</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Gerencie sua conta comercial, sincronização do link na bio e preferências de rastreamento.</p>
+        </div>
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="hidden lg:inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg shrink-0 hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Novo anúncio</span>
+        </button>
+      </div>
+
+      <!-- 2-Column Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left Column: Profile Identity + Destructive Action -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-start gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-SsE0jJYfYcpUeE-Uca3zVRqh30dS4HERLawMDaZBS3Y7B50VCGe4jHjc5HhogYrkFt7Fo7uzV0l20PAeEecioYTr-KxcroxjOnz0OCK1jUEa6TVhbp2j1JUfdQdtKpIfYZmx_WkO55rN1LsTSV3dJRyjamXIlakEODMBozuYqAabDsW2Af4LPn4Xgj4-CZbGIgMKOb1LXxmw2cTwXVZAMyCdDKI7HzENVm3mZcpH6B3DtI_9LQDORERvE4TdwA" alt="Avatar do perfil @ofertasBrasil25" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="min-w-0 flex-1 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h2 class="font-headline text-title-lg text-light-on-surface truncate" data-design-text-token="title-lg">@ofertasBrasil25</h2>
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-variant text-light-on-surface-variant font-label text-label-md shrink-0" data-design-text-token="label-md">Comercial</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Achados e ofertas diárias com entrega rápida para todo o Brasil.
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">4 ofertas no catálogo</span>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low">
+                <span data-design-text-token="label-md">Editar perfil</span>
+              </button>
+            </footer>
+          </article>
+
+          <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-error border border-light-outline-variant font-label text-label-lg hover:bg-light-error-container hover:text-light-on-error-container">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">link_off</span>
+            <span data-design-text-token="label-lg">Desconectar conta do Instagram</span>
+          </button>
+        </div>
+
+        <!-- Right Column: Instagram Integration + Preferences -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Integração com Instagram</h2>
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Conectado</span>
+            </header>
+
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <div class="w-10 h-10 rounded-md bg-light-surface-variant flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-xl text-light-primary" aria-hidden="true">link</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Link na bio sincronizado</p>
+                <p class="font-mono text-mono-md text-light-primary truncate" data-design-text-token="mono-md">bio.ofertasbrasil25.com.br</p>
+              </div>
+            </div>
+
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-sm flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Última verificação do perfil</span>
+              <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">Há 4 min</span>
+            </div>
+
+            <footer class="grid grid-cols-2 gap-gutter-sm">
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" id="btn-copy-bio-profile" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">content_copy</span>
+                <span id="copy-bio-profile-label" data-design-text-token="label-md">Copiar link</span>
+              </button>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" id="btn-sync-ig" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">sync</span>
+                <span id="sync-ig-label" data-design-text-token="label-md">Sincronizar</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Preferências da bio</h2>
+
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div class="min-w-0 flex-1">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Rastreamento UTM automático</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Identifica cliques vindos da bio e Stories</p>
+              </div>
+              <button data-component-id="toggle-standard-on" data-component-type="toggle" data-component-variant="standard" type="button" role="switch" aria-checked="true" aria-label="Ativar rastreamento UTM automático" class="pref-toggle relative inline-flex h-6 w-11 shrink-0 items-center rounded-full bg-light-primary p-0.5 transition-colors duration-state-change ease-state-change">
+                <span class="toggle-thumb inline-block h-5 w-5 translate-x-5 rounded-full bg-light-on-primary transition-transform duration-state-change ease-state-change"></span>
+              </button>
+            </div>
+
+            <hr class="border-light-outline-variant">
+
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div class="min-w-0 flex-1">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Selo de oferta verificada</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Mostra data de atualização no catálogo</p>
+              </div>
+              <button data-component-id="toggle-standard-on" data-component-type="toggle" data-component-variant="standard" type="button" role="switch" aria-checked="true" aria-label="Ativar selo de oferta verificada" class="pref-toggle relative inline-flex h-6 w-11 shrink-0 items-center rounded-full bg-light-primary p-0.5 transition-colors duration-state-change ease-state-change">
+                <span class="toggle-thumb inline-block h-5 w-5 translate-x-5 rounded-full bg-light-on-primary transition-transform duration-state-change ease-state-change"></span>
+              </button>
+            </div>
+
+            <hr class="border-light-outline-variant">
+
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div class="min-w-0 flex-1">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Alertas de pico de cliques</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Avisa quando uma oferta passa de 100 cliques/h</p>
+              </div>
+              <button data-component-id="toggle-standard" data-component-type="toggle" data-component-variant="standard" type="button" role="switch" aria-checked="false" aria-label="Ativar alertas de pico de cliques" class="pref-toggle relative inline-flex h-6 w-11 shrink-0 items-center rounded-full bg-light-surface-container-highest border border-light-outline-variant p-0.5 transition-colors duration-state-change ease-state-change">
+                <span class="toggle-thumb inline-block h-5 w-5 translate-x-0 rounded-full bg-light-on-surface-variant transition-transform duration-state-change ease-state-change"></span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="profile-toast" role="status" aria-live="polite" class="hidden fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-30 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-sm rounded-full font-label text-label-md whitespace-nowrap">
+      <span id="profile-toast-text" data-design-text-token="label-md">Link copiado!</span>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Navegação principal mobile" class="lg:hidden fixed bottom-0 left-0 right-0 z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-xs grid grid-cols-4 gap-gutter-xs">
+      <a href="#painel" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-xl" aria-hidden="true">dashboard</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Painel</span>
+      </a>
+      <a href="#catalogo" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-xl" aria-hidden="true">inventory_2</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Catálogo</span>
+      </a>
+      <a href="#cliques" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-xl" aria-hidden="true">bar_chart</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Cliques</span>
+      </a>
+      <a href="#ajustes" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-primary">
+        <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">tune</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Ajustes</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('profile-toast');
+      const toastText = document.getElementById('profile-toast-text');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.add('hidden'); }, 2200);
+      }
+      document.getElementById('btn-copy-bio-profile').addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText('https://bio.ofertasbrasil25.com.br').catch(function () {});
+        }
+        const label = document.getElementById('copy-bio-profile-label');
+        label.textContent = 'Copiado!';
+        showToast('Link da bio copiado!');
+        setTimeout(function () { label.textContent = 'Copiar link'; }, 1800);
+      });
+      document.getElementById('btn-sync-ig').addEventListener('click', function () {
+        const label = document.getElementById('sync-ig-label');
+        label.textContent = 'Atualizado';
+        showToast('Perfil @ofertasBrasil25 sincronizado!');
+        setTimeout(function () { label.textContent = 'Sincronizar'; }, 1800);
+      });
+      document.querySelectorAll('.pref-toggle').forEach(function (toggle) {
+        toggle.addEventListener('click', function () {
+          const thumb = toggle.querySelector('.toggle-thumb');
+          const next = toggle.getAttribute('aria-checked') !== 'true';
+          toggle.setAttribute('aria-checked', String(next));
+          if (next) {
+            toggle.classList.remove('bg-light-surface-container-highest', 'border', 'border-light-outline-variant');
+            toggle.classList.add('bg-light-primary');
+            thumb.classList.remove('translate-x-0', 'bg-light-on-surface-variant');
+            thumb.classList.add('translate-x-5', 'bg-light-on-primary');
+          } else {
+            toggle.classList.remove('bg-light-primary');
+            toggle.classList.add('bg-light-surface-container-highest', 'border', 'border-light-outline-variant');
+            thumb.classList.remove('translate-x-5', 'bg-light-on-primary');
+            thumb.classList.add('translate-x-0', 'bg-light-on-surface-variant');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

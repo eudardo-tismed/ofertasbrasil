@@ -1,0 +1,536 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estatísticas de Cliques e Visualizações (Web) — @ofertasBrasil25</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'success': '#0A6C4F',
+        'warning': '#D97706',
+        'light-primary': '#00523A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A6C4F',
+        'light-on-primary-container': '#96EAC5',
+        'light-secondary': '#855300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA619',
+        'light-on-secondary-container': '#684000',
+        'light-tertiary': '#77312D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#944843',
+        'light-on-tertiary-container': '#FFCDC9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF6',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF6',
+        'light-surface-dim': '#D7DBD7',
+        'light-surface-bright': '#F7FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E5',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A73',
+        'light-outline-variant': '#BEC9C2',
+        'light-inverse-surface': '#2D312F',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#84D7B3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#84D7B3',
+        'dark-on-primary': '#003827',
+        'dark-primary-container': '#0A6C4F',
+        'dark-on-primary-container': '#96EAC5',
+        'dark-secondary': '#FFB95F',
+        'dark-on-secondary': '#472A00',
+        'dark-secondary-container': '#EE9800',
+        'dark-on-secondary-container': '#5B3800',
+        'dark-tertiary': '#FFB3AD',
+        'dark-on-tertiary': '#591B19',
+        'dark-tertiary-container': '#944843',
+        'dark-on-tertiary-container': '#FFCDC9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#262B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C2',
+        'dark-outline': '#88938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312F',
+        'dark-inverse-primary': '#096C4F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Desktop Sidebar (Shell parity) -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 lg:min-h-[1024px] bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-lg justify-between" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-SsE0jJYfYcpUeE-Uca3zVRqh30dS4HERLawMDaZBS3Y7B50VCGe4jHjc5HhogYrkFt7Fo7uzV0l20PAeEecioYTr-KxcroxjOnz0OCK1jUEa6TVhbp2j1JUfdQdtKpIfYZmx_WkO55rN1LsTSV3dJRyjamXIlakEODMBozuYqAabDsW2Af4LPn4Xgj4-CZbGIgMKOb1LXxmw2cTwXVZAMyCdDKI7HzENVm3mZcpH6B3DtI_9LQDORERvE4TdwA" alt="Logo @ofertasBrasil25" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shrink-0">
+          <div class="min-w-0">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">@ofertasBrasil25</span>
+              <span class="inline-block w-2 h-2 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Link na bio ativo</p>
+          </div>
+        </div>
+
+        <nav aria-label="Navegação principal desktop" class="flex flex-col gap-gutter-xs">
+          <a href="#painel" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Painel</span>
+          </a>
+          <a href="#catalogo" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-lg">Catálogo</span>
+          </a>
+          <a href="#cliques" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-variant text-light-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg">Cliques</span>
+          </a>
+          <a href="#ajustes" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-lg">Ajustes</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Bio conectada</span>
+        <span class="font-mono text-mono-md text-light-primary truncate" data-design-text-token="mono-md">bio.ofertasbrasil25.com.br</span>
+      </div>
+    </aside>
+
+    <!-- Mobile/Tablet Sticky Header -->
+    <header class="lg:hidden sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-SsE0jJYfYcpUeE-Uca3zVRqh30dS4HERLawMDaZBS3Y7B50VCGe4jHjc5HhogYrkFt7Fo7uzV0l20PAeEecioYTr-KxcroxjOnz0OCK1jUEa6TVhbp2j1JUfdQdtKpIfYZmx_WkO55rN1LsTSV3dJRyjamXIlakEODMBozuYqAabDsW2Af4LPn4Xgj4-CZbGIgMKOb1LXxmw2cTwXVZAMyCdDKI7HzENVm3mZcpH6B3DtI_9LQDORERvE4TdwA" alt="Logo @ofertasBrasil25" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0">
+        <div class="min-w-0">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">@ofertasBrasil25</span>
+            <span class="inline-block w-2 h-2 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Link na bio ativo</p>
+        </div>
+      </div>
+
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md shrink-0">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">add</span>
+        <span data-design-text-token="label-md">Novo anúncio</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 max-w-6xl mx-auto w-full px-page-margin lg:px-gutter-xl py-gutter-lg lg:py-gutter-xl pb-24 lg:pb-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Desktop Top Bar + Filters -->
+      <section aria-labelledby="stats-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+          <div>
+            <h1 id="stats-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Estatísticas de Cliques e Visualizações</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Acompanhe visualizações da bio, cliques e conversão por loja afiliada.</p>
+          </div>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="hidden lg:inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg shrink-0 hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Novo anúncio</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <!-- Period Chips -->
+          <div class="flex items-center gap-gutter-sm" role="group" aria-label="Selecionar período">
+            <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-period="today" type="button" aria-pressed="true" class="period-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md shrink-0">
+              <span data-design-text-token="label-md">Hoje</span>
+            </button>
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-period="7d" type="button" aria-pressed="false" class="period-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md shrink-0 hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">7 dias</span>
+            </button>
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-period="30d" type="button" aria-pressed="false" class="period-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md shrink-0 hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">30 dias</span>
+            </button>
+          </div>
+
+          <!-- Affiliate Platform Filter Chips -->
+          <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs sm:pb-0" role="group" aria-label="Filtrar estatísticas por plataforma afiliada">
+            <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-platform-filter="all" type="button" aria-pressed="true" class="platform-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md shrink-0">
+              <span data-design-text-token="label-md">Todas plataformas</span>
+            </button>
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-platform-filter="shopee" type="button" aria-pressed="false" class="platform-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md shrink-0 hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Shopee</span>
+            </button>
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-platform-filter="mercadolivre" type="button" aria-pressed="false" class="platform-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md shrink-0 hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Mercado Livre</span>
+            </button>
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-platform-filter="amazon" type="button" aria-pressed="false" class="platform-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md shrink-0 hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Amazon</span>
+            </button>
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-platform-filter="outras" type="button" aria-pressed="false" class="platform-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md shrink-0 hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Outras</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-Column KPI Grid -->
+      <section aria-label="Indicadores principais" class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Visualizações</p>
+            <span class="material-symbols-outlined text-base text-light-on-surface-variant" aria-hidden="true">visibility</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p id="kpi-views" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">9.042</p>
+            <span id="kpi-views-delta" class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">+22% vs. ontem</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Cliques</p>
+            <span class="material-symbols-outlined text-base text-light-primary" aria-hidden="true">ads_click</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p id="kpi-clicks" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">1.284</p>
+            <span id="kpi-clicks-delta" class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">+18% vs. ontem</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Taxa CTR</p>
+            <span class="material-symbols-outlined text-base text-light-on-surface-variant" aria-hidden="true">percent</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p id="kpi-ctr" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">14,2%</p>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bio → Oferta</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Horário pico</p>
+            <span class="material-symbols-outlined text-base text-light-on-surface-variant" aria-hidden="true">schedule</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p id="kpi-peak" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">20h–22h</p>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Maior conversão</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Chart + Traffic Sources Row -->
+      <section aria-label="Gráfico semanal e origem dos acessos" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+        <div class="lg:col-span-7">
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cliques e visualizações</h2>
+                <p id="chart-subtitle" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Distribuição diária na semana</p>
+              </div>
+              <div class="flex items-center gap-gutter-md shrink-0">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="inline-block w-2.5 h-2.5 rounded-sm bg-light-surface-variant border border-light-outline-variant" aria-hidden="true"></span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Views</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="inline-block w-2.5 h-2.5 rounded-sm bg-light-primary" aria-hidden="true"></span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Cliques</span>
+                </div>
+              </div>
+            </header>
+
+            <div class="grid grid-cols-7 gap-gutter-sm items-end pt-gutter-sm" role="img" aria-label="Gráfico comparativo de visualizações e cliques na semana">
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="w-full h-32 flex items-end justify-center gap-1.5"><div class="w-3 bg-light-surface-variant rounded-sm h-20"></div><div class="w-3 bg-light-primary rounded-sm h-10"></div></div>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Seg</span>
+              </div>
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="w-full h-32 flex items-end justify-center gap-1.5"><div class="w-3 bg-light-surface-variant rounded-sm h-24"></div><div class="w-3 bg-light-primary rounded-sm h-14"></div></div>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Ter</span>
+              </div>
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="w-full h-32 flex items-end justify-center gap-1.5"><div class="w-3 bg-light-surface-variant rounded-sm h-28"></div><div class="w-3 bg-light-primary rounded-sm h-16"></div></div>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Qua</span>
+              </div>
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="w-full h-32 flex items-end justify-center gap-1.5"><div class="w-3 bg-light-surface-variant rounded-sm h-24"></div><div class="w-3 bg-light-primary rounded-sm h-14"></div></div>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Qui</span>
+              </div>
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="w-full h-32 flex items-end justify-center gap-1.5"><div class="w-3 bg-light-surface-variant rounded-sm h-32"></div><div class="w-3 bg-light-primary rounded-sm h-20"></div></div>
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Sex</span>
+              </div>
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="w-full h-32 flex items-end justify-center gap-1.5"><div class="w-3 bg-light-surface-variant rounded-sm h-28"></div><div class="w-3 bg-light-primary rounded-sm h-16"></div></div>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sáb</span>
+              </div>
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="w-full h-32 flex items-end justify-center gap-1.5"><div class="w-3 bg-light-surface-variant rounded-sm h-16"></div><div class="w-3 bg-light-primary rounded-sm h-12"></div></div>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Dom</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="lg:col-span-5">
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Origem dos acessos</h2>
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-lg text-light-primary" aria-hidden="true">link</span>
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Link na bio do perfil</span>
+                </div>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">68% · 873</span>
+              </div>
+              <hr class="border-light-outline-variant">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-lg text-light-on-surface-variant" aria-hidden="true">amp_stories</span>
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Sticker nos Stories</span>
+                </div>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">24% · 308</span>
+              </div>
+              <hr class="border-light-outline-variant">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-lg text-light-on-surface-variant" aria-hidden="true">send</span>
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Direct e Reels</span>
+                </div>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">8% · 103</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Performance by Offer -->
+      <section aria-labelledby="offers-perf-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 id="offers-perf-heading" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Desempenho por oferta</h2>
+          <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">4 links</span>
+        </div>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Fone Bluetooth ANC Pro · Amazon</span>
+              <span class="font-label text-label-md text-light-primary tabular-nums shrink-0" data-design-text-token="label-md">19,4% CTR</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-light-primary rounded-full w-5/6"></div></div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">2.773 views</span>
+              <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">538 cliques</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Air Fryer Digital 5L · Mercado Livre</span>
+              <span class="font-label text-label-md text-light-primary tabular-nums shrink-0" data-design-text-token="label-md">16,8% CTR</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-light-primary rounded-full w-2/3"></div></div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">2.452 views</span>
+              <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">412 cliques</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Cafeteira Espresso Inox · Shopee</span>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-md">11,5% CTR</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-light-primary rounded-full w-1/3"></div></div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">1.904 views</span>
+              <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">219 cliques</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Smartwatch Fit AMOLED · Magalu</span>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-md">9,2% CTR</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-light-outline rounded-full w-1/4"></div></div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">1.250 views</span>
+              <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">115 cliques</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Navegação principal mobile" class="lg:hidden fixed bottom-0 left-0 right-0 z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-xs grid grid-cols-4 gap-gutter-xs">
+      <a href="#painel" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-xl" aria-hidden="true">dashboard</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Painel</span>
+      </a>
+      <a href="#catalogo" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-xl" aria-hidden="true">inventory_2</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Catálogo</span>
+      </a>
+      <a href="#cliques" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-primary">
+        <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bar_chart</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Cliques</span>
+      </a>
+      <a href="#ajustes" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-xl" aria-hidden="true">tune</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Ajustes</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const periodData = {
+        today: { views: '9.042', viewsDelta: '+22% vs. ontem', clicks: '1.284', clicksDelta: '+18% vs. ontem', ctr: '14,2%', peak: '20h–22h', subtitle: 'Distribuição diária na semana' },
+        '7d': { views: '58.310', viewsDelta: '+15% vs. semana ant.', clicks: '8.690', clicksDelta: '+12% vs. semana ant.', ctr: '14,9%', peak: '19h–22h', subtitle: 'Últimos 7 dias' },
+        '30d': { views: '241.800', viewsDelta: '+31% vs. mês ant.', clicks: '33.610', clicksDelta: '+27% vs. mês ant.', ctr: '13,9%', peak: '20h–23h', subtitle: 'Últimos 30 dias' }
+      };
+      document.querySelectorAll('.period-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const d = periodData[chip.getAttribute('data-period')];
+          if (!d) return;
+          document.querySelectorAll('.period-chip').forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary');
+          document.getElementById('kpi-views').textContent = d.views;
+          document.getElementById('kpi-views-delta').textContent = d.viewsDelta;
+          document.getElementById('kpi-clicks').textContent = d.clicks;
+          document.getElementById('kpi-clicks-delta').textContent = d.clicksDelta;
+          document.getElementById('kpi-ctr').textContent = d.ctr;
+          document.getElementById('kpi-peak').textContent = d.peak;
+          document.getElementById('chart-subtitle').textContent = d.subtitle;
+        });
+      });
+
+      const platformStats = {
+        all: { views: '9.042', clicks: '1.284', ctr: '14,2%' },
+        shopee: { views: '1.904', clicks: '219', ctr: '11,5%' },
+        mercadolivre: { views: '2.452', clicks: '412', ctr: '16,8%' },
+        amazon: { views: '2.773', clicks: '538', ctr: '19,4%' },
+        outras: { views: '1.250', clicks: '115', ctr: '9,2%' }
+      };
+      document.querySelectorAll('.platform-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const stats = platformStats[chip.getAttribute('data-platform-filter')];
+          if (!stats) return;
+          document.querySelectorAll('.platform-chip').forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary');
+          document.getElementById('kpi-views').textContent = stats.views;
+          document.getElementById('kpi-clicks').textContent = stats.clicks;
+          document.getElementById('kpi-ctr').textContent = stats.ctr;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
