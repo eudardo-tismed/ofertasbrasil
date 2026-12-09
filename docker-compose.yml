@@ -1,15 +1,13 @@
 services:
-  ofertasbrasil:
+  gerenciadorofertas:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
-    image: ofertasbrasil:latest
-    container_name: ofertasbrasil
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://gerenciadorofertas.dev-ebarros.com.br}
+    image: gerenciadorofertas:latest
+    container_name: gerenciadorofertas
     restart: unless-stopped
-    ports:
-      - "${APP_PORT:-3000}:3000"
     extra_hosts:
       - "host.docker.internal:host-gateway"
     environment:
@@ -40,9 +38,22 @@ services:
       AWS_S3_PUBLIC_URL: ${AWS_S3_PUBLIC_URL:-}
 
       # URL pública do site
-      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://gerenciadorofertas.dev-ebarros.com.br}
     volumes:
-      - ofertasbrasil_uploads:/app/uploads
+      - gerenciadorofertas_uploads:/app/uploads
+    networks:
+      - portainer_default
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=portainer_default"
+      - "traefik.http.routers.gerenciadorofertas.rule=Host(`gerenciadorofertas.dev-ebarros.com.br`)"
+      - "traefik.http.routers.gerenciadorofertas.entrypoints=websecure"
+      - "traefik.http.routers.gerenciadorofertas.tls.certresolver=leresolver"
+      - "traefik.http.services.gerenciadorofertas.loadbalancer.server.port=3000"
 
 volumes:
-  ofertasbrasil_uploads:
+  gerenciadorofertas_uploads:
+
+networks:
+  portainer_default:
+    external: true
